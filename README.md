@@ -1,19 +1,20 @@
 # Boston Jobs
 
-Open roles in Boston: 60 roles at 37 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=boston).** Last updated 2026-11-27.
+Open roles in Boston: 60 roles at 37 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=boston).** Last updated 2026-11-28.
 
 All 60 are listed below. Browse the newest on [warmada.com/jobs/boston](https://warmada.com/jobs/boston?utm_source=github&utm_medium=list&utm_campaign=boston).
 
-**By role:** Software Engineering (9) · Data (2) · Product Management (3) · Design (1) · Marketing (3) · Sales (10) · Customer Success (1) · Operations (5) · Finance (1) · HR & Recruiting (3) · Other (22)
+**By role:** Software Engineering (10) · Data (2) · Product Management (3) · Design (1) · Marketing (3) · Sales (10) · Customer Success (1) · Operations (4) · Finance (1) · HR & Recruiting (3) · Other (22)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Boston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (9)
+## Software Engineering (10)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Lead Security Engineer, Cloud Infrastructure | Boston, MA | Nov 27 | [Apply](https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003) · [Find the hiring manager](https://warmada.com/job/klaviyo-lead-security-engineer-cloud-infrastructure-60adccf3-0a7f-4720-9736-e23d1f72069b?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Senior Software Engineer, Applied AI | Boston, MA | Nov 25 | [Apply](https://www.klaviyo.com/careers/jobs/8215593003?gh_jid=8215593003) · [Find the hiring manager](https://warmada.com/job/klaviyo-senior-software-engineer-applied-ai-6ae3146b-b280-431b-a728-edcf38f5449d?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Engineering Manager - Applied AI | Boston, MA | Nov 25 | [Apply](https://www.klaviyo.com/careers/jobs/8215592003?gh_jid=8215592003) · [Find the hiring manager](https://warmada.com/job/klaviyo-engineering-manager-applied-ai-9f709780-01e7-44ac-863b-a7e25086a066?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | PathAI | Senior Software Engineer, Deployment &amp; Platform | Boston, MA (Hybrid) | Nov 23 | [Apply](https://www.pathai.com/careers/8959078002?gh_jid=8959078002) · [Find the hiring manager](https://warmada.com/job/pathai-senior-software-engineer-deployment-and-platform-00faebca-f907-4e92-b64e-8d74e52a321b?utm_source=github&utm_medium=list&utm_campaign=boston) |
@@ -74,7 +75,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Benchling](https://warmada.com/companies/benchling?utm_source=github&utm_medium=list&utm_campaign=boston) | Implementation Manager | Boston, MA | Nov 18 | [Apply](https://jobs.ashbyhq.com/benchling/13d16488-e9f4-4c1c-baad-3cfdb137ab57) · [Find the hiring manager](https://warmada.com/job/benchling-implementation-manager-e6279c11-c569-4687-bf91-4891b57f3f18?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
-## Operations (5)
+## Operations (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -82,7 +83,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=boston) | Chief of Staff to the Chief Operating Officer | Boston, MA | Nov 20 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8392824) · [Find the hiring manager](https://warmada.com/job/toast-chief-of-staff-to-the-chief-operating-officer-1df1af1d-12b6-459e-aa45-c0426199e287?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=boston) | Sr. Manager, Revenue Operations | US \| Massachusetts \| Boston | Nov 19 | [Apply](https://jobs.ashbyhq.com/opengov/9eea91a4-9068-4f45-b81e-6425095ed1f8) · [Find the hiring manager](https://warmada.com/job/opengov-sr-manager-revenue-operations-cdc02a5e-4540-4d19-a48b-30ef56cf2fb7?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | Sereact | Procurement Specialist US | Boston, Massachusetts | Nov 18 | [Apply](https://jobs.ashbyhq.com/sereact/c1cf71a2-de2c-47af-b255-995aeef292a0) · [Find the hiring manager](https://warmada.com/job/sereact-procurement-specialist-us-c4376f0a-c222-4190-b9ad-6ae55ae8ccaf?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| [Anthropic](https://warmada.com/companies/anthropic?utm_source=github&utm_medium=list&utm_campaign=boston) | Technical Program Manager, Life Sciences Research (Genetic Medicine) | Boston, MA; San Francisco, CA \| New York City, NY \| Seattle, WA | Nov 13 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5481980008) · [Find the hiring manager](https://warmada.com/job/anthropic-technical-program-manager-life-sciences-research-genetic-medicine-93feed0e-25df-41bb-b257-02d78955a49f?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
 ## Finance (1)
 
