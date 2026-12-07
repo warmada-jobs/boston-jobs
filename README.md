@@ -1,16 +1,16 @@
 # Boston Jobs
 
-Open roles in Boston: 71 roles at 31 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=boston).** Last updated 2026-12-06.
+Open roles in Boston: 66 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=boston).** Last updated 2026-12-07.
 
-All 71 are listed below. Browse the newest on [warmada.com/jobs/boston](https://warmada.com/jobs/boston?utm_source=github&utm_medium=list&utm_campaign=boston).
+All 66 are listed below. Browse the newest on [warmada.com/jobs/boston](https://warmada.com/jobs/boston?utm_source=github&utm_medium=list&utm_campaign=boston).
 
-**By role:** Software Engineering (9) · Hardware Engineering (1) · Product Management (1) · Design (3) · Marketing (6) · Sales (9) · Customer Success (6) · Operations (4) · Finance (2) · HR & Recruiting (2) · Other (28)
+**By role:** Software Engineering (7) · Hardware Engineering (1) · Product Management (1) · Design (3) · Marketing (6) · Sales (8) · Customer Success (6) · Operations (4) · Finance (3) · Other (27)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Boston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Boston. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (9)
+## Software Engineering (7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -21,8 +21,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Lead Security Engineer, Cloud Infrastructure | Boston, MA | Nov 27 | [Apply](https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003) · [Find the hiring manager](https://warmada.com/job/klaviyo-lead-security-engineer-cloud-infrastructure-60adccf3-0a7f-4720-9736-e23d1f72069b?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Senior Software Engineer, Applied AI | Boston, MA | Nov 25 | [Apply](https://www.klaviyo.com/careers/jobs/8215593003?gh_jid=8215593003) · [Find the hiring manager](https://warmada.com/job/klaviyo-senior-software-engineer-applied-ai-6ae3146b-b280-431b-a728-edcf38f5449d?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Engineering Manager - Applied AI | Boston, MA | Nov 25 | [Apply](https://www.klaviyo.com/careers/jobs/8215592003?gh_jid=8215592003) · [Find the hiring manager](https://warmada.com/job/klaviyo-engineering-manager-applied-ai-9f709780-01e7-44ac-863b-a7e25086a066?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| PathAI | Senior Software Engineer, Deployment &amp; Platform | Boston, MA (Hybrid) | Nov 23 | [Apply](https://www.pathai.com/careers/8959078002?gh_jid=8959078002) · [Find the hiring manager](https://warmada.com/job/pathai-senior-software-engineer-deployment-and-platform-00faebca-f907-4e92-b64e-8d74e52a321b?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| PathAI | Staff Software Engineer, Database &amp; Data Platform | Boston, MA (Hybrid) | Nov 23 | [Apply](https://www.pathai.com/careers/8959069002?gh_jid=8959069002) · [Find the hiring manager](https://warmada.com/job/pathai-staff-software-engineer-database-and-data-platform-4b54adc3-7df4-4967-8358-780945ccdd72?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
 ## Hardware Engineering (1)
 
@@ -55,7 +53,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Real Chemistry](https://warmada.com/companies/real-chemistry?utm_source=github&utm_medium=list&utm_campaign=boston) | 21GRAMS- Senior Copywriter | Boston - Massachusetts; Chicago - Illinois; Lambertville - New Jersey; Remote - USA; San Francisco - California; Water Street - New York | Dec 2 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5470095008) · [Find the hiring manager](https://warmada.com/job/real-chemistry-21grams-senior-copywriter-34159764-02c1-424f-852b-7e20f156e24c?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Crunchtime](https://warmada.com/companies/crunchtime?utm_source=github&utm_medium=list&utm_campaign=boston) | Product Marketing Manager | Boston, Massachusetts, United States | Dec 1 | [Apply](https://www.crunchtime.com/open-positions?gh_jid=6267206004) · [Find the hiring manager](https://warmada.com/job/crunchtime-product-marketing-manager-b2b87db6-57a2-480d-91cc-fea774b4dabb?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
-## Sales (9)
+## Sales (8)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -67,7 +65,6 @@ A bad listing? Email hello@warmada.com with the link.
 | PointFive | Enterprise Sales Development Representative | Boston | Dec 1 | [Apply](https://jobs.ashbyhq.com/pointfive/1098c46b-4cf6-43e8-a342-58ed8e0b3f5c) · [Find the hiring manager](https://warmada.com/job/pointfive-enterprise-sales-development-representative-8f4d9a32-1bc8-4de1-a9aa-b1a5726bddf9?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=boston) | Account Executive, SMG | US \| Massachusetts \| Boston | Nov 25 | [Apply](https://jobs.ashbyhq.com/opengov/f2ce2634-e393-424a-94e3-7b87745aad51) · [Find the hiring manager](https://warmada.com/job/opengov-account-executive-smg-a703b217-16c1-48bb-b53f-7b5cbe6118fb?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Ambient.ai](https://warmada.com/companies/ambient-ai?utm_source=github&utm_medium=list&utm_campaign=boston) | Channel Sales Manager | Boston | Nov 24 | [Apply](https://jobs.ashbyhq.com/ambient.ai/3c99e0ab-ddf7-433b-ada3-73c305a7b8ca) · [Find the hiring manager](https://warmada.com/job/ambient-ai-channel-sales-manager-98d8caeb-272e-4388-8c2a-a82ce6b8c493?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| [Harness](https://warmada.com/companies/harness?utm_source=github&utm_medium=list&utm_campaign=boston) | Senior Account Executive, Security | Boston, Massachusetts, United States | Nov 23 | [Apply](https://www.harness.io/company/jobs/apply?gh_jid=5304180007&gh_jid=5304180007) · [Find the hiring manager](https://warmada.com/job/harness-senior-account-executive-security-d27979d5-ce9b-4506-8ef6-c57ec8484f00?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
 ## Customer Success (6)
 
@@ -89,21 +86,15 @@ A bad listing? Email hello@warmada.com with the link.
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=boston) | Service Operations Associate (Boston, MA) | Boston, Massachusetts, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5498927008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-service-operations-associate-boston-ma-86269191-eeb1-4700-a939-f7f962c59a44?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=boston) | Project Manager, Data Center Design | Atlanta, Georgia, United States; Austin, Texas, United States; Boston, Massachusetts, United States; Charlotte, North Carolina, United States; Chicago, Illinois, United States; Cleveland, Ohio, United States; Columbus, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Des Moines, Iowa, United States; Detroit, Michigan, United States; Dubai, Dubai, United Arab Emirates; Durham, North Carolina, United States; Fort Worth, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Lincoln, Nebraska, United States; Los Angeles, California, United States; Minneapolis, Minnesota, United States; Nashville, Tennessee, United States; New York, New York, United States; Omaha, Nebraska, United States; Orlando, Florida, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; Riverside, California, United States; Sacramento, California, United States; San Diego, California, United States; San Francisco, California, United States; Seattle, Washington, United States; Sonoma, California, United States; Washington, D.C.; West Palm Beach, Florida, United States | Nov 29 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5489316008) · [Find the hiring manager](https://warmada.com/job/dlr-group-project-manager-data-center-design-aac0ff7d-5014-486d-ab1b-8341641dad97?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
-## Finance (2)
+## Finance (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| Gradient AI | Assistant Controller | Boston | Dec 4 | [Apply](https://job-boards.greenhouse.io/gradientai/jobs/8225481003) · [Find the hiring manager](https://warmada.com/job/gradient-ai-assistant-controller-92c462b9-fe18-4d9f-be88-1c777175df3a?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Hi Marley](https://warmada.com/companies/hi-marley?utm_source=github&utm_medium=list&utm_campaign=boston) | Staff Accountant | Hybrid - Boston, MA | Dec 4 | [Apply](https://www.himarley.com/job-openings?gh_jid=8223850003) · [Find the hiring manager](https://warmada.com/job/hi-marley-staff-accountant-095f3b12-6220-4438-82d9-3ff8c877774c?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Arcadia](https://warmada.com/companies/arcadia?utm_source=github&utm_medium=list&utm_campaign=boston) | VBC Modeling Actuary | Boston, DC, Remote | Dec 2 | [Apply](https://jobs.lever.co/arcadia/fa263cef-d502-43a5-a0a5-11e242daae58) · [Find the hiring manager](https://warmada.com/job/arcadia-vbc-modeling-actuary-6d5892a1-d4c8-4b69-8395-bc74739f436d?utm_source=github&utm_medium=list&utm_campaign=boston) |
 
-## HR & Recruiting (2)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Lead Executive Recruiter, Non Tech | Boston, MA | Nov 23 | [Apply](https://www.klaviyo.com/careers/jobs/8211071003?gh_jid=8211071003) · [Find the hiring manager](https://warmada.com/job/klaviyo-lead-executive-recruiter-non-tech-350a5baf-0066-43b8-8f8a-c3166dd2a0e2?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| [Klaviyo](https://warmada.com/companies/klaviyo?utm_source=github&utm_medium=list&utm_campaign=boston) | Lead Executive Recruiter, R&amp;D | Boston, MA | Nov 23 | [Apply](https://www.klaviyo.com/careers/jobs/8211070003?gh_jid=8211070003) · [Find the hiring manager](https://warmada.com/job/klaviyo-lead-executive-recruiter-r-and-d-ef99f85c-5b46-444e-a4fc-c65b4d763489?utm_source=github&utm_medium=list&utm_campaign=boston) |
-
-## Other (28)
+## Other (27)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -134,4 +125,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Pearl Health](https://warmada.com/companies/pearl-health?utm_source=github&utm_medium=list&utm_campaign=boston) | Senior Medical Director, Clinical Performance | New York City, Boston, or Remote | Nov 24 | [Apply](https://jobs.ashbyhq.com/pearlhealth/f5477a3a-faec-4af1-8c60-a38102363724) · [Find the hiring manager](https://warmada.com/job/pearl-health-senior-medical-director-clinical-performance-2164eebf-1602-403a-9ad3-a75a3da2748a?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | Mejuri | Floor Lead (Retail) (Full-time) | Chestnut Hill, Boston | Nov 24 | [Apply](https://job-boards.greenhouse.io/mejuri/jobs/4732061006) · [Find the hiring manager](https://warmada.com/job/mejuri-floor-lead-retail-full-time-7e4d5769-86f1-43c8-9d3e-73d81697443e?utm_source=github&utm_medium=list&utm_campaign=boston) |
 | [Blank Street](https://warmada.com/companies/blank-street?utm_source=github&utm_medium=list&utm_campaign=boston) | Cafe Manager \| Boston | Boston, Massachusetts | Nov 24 | [Apply](https://job-boards.greenhouse.io/blankstreet/jobs/8215367003) · [Find the hiring manager](https://warmada.com/job/blank-street-cafe-manager-boston-e173db28-38fb-42fb-a2df-fc0dc5385fa6?utm_source=github&utm_medium=list&utm_campaign=boston) |
-| [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=boston) | Evening Concierge (Monday-Friday, 3-11pm) | Boston, MA, 02115 | Nov 23 | [Apply](https://www.bozzuto.com/careers/job-search/5493052008/?gh_jid=5493052008) · [Find the hiring manager](https://warmada.com/job/bozzuto-evening-concierge-monday-friday-3-11pm-3a9f26e6-a465-43b3-ad9c-840649bc3dd6?utm_source=github&utm_medium=list&utm_campaign=boston) |
